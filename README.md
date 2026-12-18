@@ -5,7 +5,7 @@ Program Studi Bisnis Digital, Universitas Negeri Surabaya
 Dosen pengampu: Audika Briantari Zaen, S.Pd., M.Kom.
 
 ## Isi repositori
-- `db_matrix_jami_abadi.sql` : skrip basis data (tabel, constraint, data contoh, view)
+- `if0_43593160_matris_jami_abadi.sql (1).zip` : skrip basis data (tabel, constraint, data contoh, view)
 - Dashboard: https://matris-jami-abadi.infinityfree.me/dashboard.php
 
 ## Struktur basis data
